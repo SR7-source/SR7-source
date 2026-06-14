@@ -1,4 +1,9 @@
-## Hi there 👋
+# Hey, I'm Satvik
+Incoming CS student | Cybersecurity Enthusiast
+- Learning cybersecurity through TryHackMe
+- I write on Medium on various topics
+- Currently exploring: Networking, Linux, Web Security
+- https://medium.com/@rawatsatvik2007
 
 <!--
 **SR7-source/SR7-source** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
