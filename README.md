@@ -1,5 +1,5 @@
 # Hey, I'm Satvik
-Incoming CS student | Cybersecurity Enthusiast
+Geoinformatics undergrad @NSUT | Cybersecurity Enthusiast
 - Learning cybersecurity through TryHackMe
 - I write on Medium on various topics
 - Currently exploring: Networking, Linux, Web Security
